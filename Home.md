@@ -1,4 +1,4 @@
-**Commandes GIT** 
+# Commandes GIT
 
 ## Récupérer le repository 
 
