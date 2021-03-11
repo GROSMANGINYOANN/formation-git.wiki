@@ -12,8 +12,16 @@ cd formation-git
 
 git status
 
+## Ajout en memoire d'un fichier
+
 git add . 
+
+## Ajout d'un message
 
 git commit -m "Mon 1er commit"
 
+## Ajout du fichier sur le site
+
 git push 
+
+git checkout --. ou --nom du fichier
